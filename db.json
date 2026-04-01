@@ -1,0 +1,81 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "location": "Remote",
+      "type": "Full-time",
+      "company": "ABC Tech"
+    },
+    {
+      "id": 2,
+      "title": "Backend Engineer",
+      "location": "Bangalore",
+      "type": "Full-time",
+      "company": "CloudScale Solutions"
+    },
+    {
+      "id": 3,
+      "title": "DevOps Engineer",
+      "location": "Delhi",
+      "type": "Full-time",
+      "company": "InfraWorks"
+    },
+    {
+      "id": 4,
+      "title": "Data Scientist",
+      "location": "Remote",
+      "type": "Part-time",
+      "company": "Insight Analytics"
+    },
+    {
+      "id": 5,
+      "title": "Product Manager",
+      "location": "Bangalore",
+      "type": "Full-time",
+      "company": "InnovateX"
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Designer",
+      "location": "Delhi",
+      "type": "Contract",
+      "company": "DesignLab"
+    },
+    {
+      "id": 7,
+      "title": "Quality Assurance Engineer",
+      "location": "Remote",
+      "type": "Full-time",
+      "company": "TestRight"
+    },
+    {
+      "id": 8,
+      "title": "Machine Learning Engineer",
+      "location": "Bangalore",
+      "type": "Full-time",
+      "company": "AI Dynamics"
+    },
+    {
+      "id": 9,
+      "title": "Technical Support Specialist",
+      "location": "Delhi",
+      "type": "Full-time",
+      "company": "SupportHub"
+    },
+    {
+      "id": 10,
+      "title": "Cybersecurity Analyst",
+      "location": "Remote",
+      "type": "Full-time",
+      "company": "SecureNet"
+    },
+    {
+      "id": 11,
+      "title": "Cloud Architect",
+      "location": "Bangalore",
+      "type": "Full-time",
+      "company": "NimbusTech"
+    }
+  ]
+}
